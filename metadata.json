@@ -1,0 +1,5 @@
+{
+  "name": "PipeCut Pro",
+  "description": "A professional pipe cutting optimization tool using the First-Fit Decreasing algorithm to minimize material waste and scrap.",
+  "requestFramePermissions": []
+}
